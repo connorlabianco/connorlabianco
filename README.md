@@ -85,14 +85,3 @@ Upload a video of yourself speaking and get back an analysis of your delivery. T
 </div>
 
 ---
-
-<div align="center">
-
-### Let's Connect
-
-Making a real difference in people's lives through statistics, data science, and AI.
-
-[![Website](https://img.shields.io/badge/clabianco.fyi-8B9D83?style=for-the-badge&logo=googlechrome&logoColor=white)](https://clabianco.fyi)
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-8B9D83?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/connorlabianco)
-
-</div>
