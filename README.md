@@ -8,7 +8,7 @@
 
 ---
 
-I'm a senior at UCSB studying Statistics and Data Science. I train and test models, build the data pipelines behind them, and ship the results as tools people can open and use. In summer 2026 I did NSF-funded machine learning research at the University of Rochester.
+I study Statistics and Data Science at the University of California, Santa Barbara. I train and test models, build the data pipelines behind them, and ship the results as tools people can open and use. In summer 2026 I did NSF-funded machine learning research at the University of Rochester.
 
 **Open to full-time roles in Data Science, Data Analytics, and AI/ML starting 2027. Open to relocation.**
 
